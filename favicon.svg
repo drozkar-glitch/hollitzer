@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="skyBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064e3b" />
+      <stop offset="55%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#022c22" />
+    </linearGradient>
+    <linearGradient id="waterGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+    <linearGradient id="woodWall" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#b45309" />
+    </linearGradient>
+    <linearGradient id="woodSide" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d97706" />
+      <stop offset="100%" stop-color="#78350f" />
+    </linearGradient>
+    <linearGradient id="roofTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#475569" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <linearGradient id="pineGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <linearGradient id="winGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7" />
+      <stop offset="100%" stop-color="#fbbf24" />
+    </linearGradient>
+    <filter id="drop3d" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#020617" flood-opacity="0.55" />
+    </filter>
+  </defs>
+
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="url(#skyBg)" stroke="#1e293b" stroke-width="2" />
+  <circle cx="96" cy="28" r="9" fill="#fde68a" opacity="0.9" />
+
+  <!-- Hladina přehrady v popředí -->
+  <path d="M8 94 Q36 88 64 94 T120 92 L120 100 Q120 122 98 122 L30 122 Q8 122 8 100 Z" fill="url(#waterGrad)" opacity="0.9" />
+  <path d="M24 104 Q44 100 64 104 T104 103" fill="none" stroke="#bae6fd" stroke-width="2" stroke-linecap="round" opacity="0.65" />
+
+  <!-- Borovice v pozadí -->
+  <g filter="url(#drop3d)">
+    <polygon points="28,26 42,50 14,50" fill="url(#pineGrad)" />
+    <polygon points="28,38 45,66 11,66" fill="url(#pineGrad)" />
+    <rect x="25" y="66" width="6" height="12" rx="1" fill="#78350f" />
+
+    <!-- 3D Mobilheim s dřevěnou terasou -->
+    <polygon points="34,82 78,94 110,80 66,68" fill="#92400e" />
+    <polygon points="36,52 78,63 78,89 36,78" fill="url(#woodWall)" />
+    <polygon points="78,63 106,51 106,77 78,89" fill="url(#woodSide)" />
+    <polygon points="32,49 78,61 110,48 64,37" fill="url(#roofTop)" />
+
+    <!-- Francouzské okno a teplé světlo uvnitř -->
+    <polygon points="43,58 58,62 58,79 43,75" fill="url(#winGlow)" />
+    <polygon points="63,63 73,65.5 73,77.5 63,75" fill="url(#winGlow)" />
+    <line x1="50.5" y1="60" x2="50.5" y2="77" stroke="#78350f" stroke-width="1.5" />
+
+    <!-- Zábradlí kryté terasy -->
+    <polyline points="34,82 54,88 54,79" fill="none" stroke="#fde68a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

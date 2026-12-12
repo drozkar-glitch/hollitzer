@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<!-- STAVITEL_WEB_PROJECT: hollitzer -->
+<html lang="cs" data-theme-mode="auto">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mobilheim Hollitzer — Ubytování v lesním kempu u přehrady na Plzeňsku</title>
+  <meta name="description" content="Rezervace pobytu v moderním plně vybaveném mobilheimu Hollitzer v klidném lesním kempu přímo u přehrady nedaleko Plzně. Krytá terasa, gril, soukromí a online kalendář obsazenosti.">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <script>
+    (function () {
+      try {
+        var mode = localStorage.getItem('hollitzer_theme_mode') || 'auto';
+        var sysDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var resolved = (mode === 'light' || mode === 'dark') ? mode : (sysDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', resolved);
+        document.documentElement.setAttribute('data-theme-mode', mode);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#uvod" class="brand" aria-label="Mobilheim Hollitzer — úvod">
+        <img src="favicon.svg" alt="" class="brand-icon" width="38" height="38">
+        <span class="brand-text">
+          <strong>Mobilheim Hollitzer</strong>
+          <small data-cfg="subtitle">Lesní kemp u přehrady • Plzeňsko</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Hlavní navigace">
+        <a href="#ubytovani">Vybavení</a>
+        <a href="#galerie">Galerie</a>
+        <a href="#rezervace">Rezervace &amp; Kalendář</a>
+        <a href="#okoli">Přehrada &amp; Okolí</a>
+        <a href="#cenik">Ceník</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="theme-segmented" role="group" aria-label="Režim barevného motivu">
+          <button type="button" class="theme-seg-btn" data-theme-set="auto" title="Automaticky podle systému">Auto</button>
+          <button type="button" class="theme-seg-btn" data-theme-set="light" title="Světlý denní režim">☀️ Den</button>
+          <button type="button" class="theme-seg-btn" data-theme-set="dark" title="Tmavý noční režim">🌙 Noc</button>
+        </div>
+        <button type="button" class="menu-btn" id="mobileMenuBtn" aria-label="Otevřít menu" aria-expanded="false" aria-controls="mainNav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="uvod">
+    <!-- 1. HERO SEKCE -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow-badge">
+            <span class="status-dot"></span>
+            <span data-cfg="subtitle">Lesní kemp u přehrady • Plzeňsko</span>
+          </div>
+          <h1>Klid borového lesa, vůně dřeva a přehrada pár kroků od terasy.</h1>
+          <p class="hero-lead">
+            Odpočiňte si v moderním, celoročně zatepleném <strong>Mobilheimu Hollitzer</strong> uprostřed klidného lesního kempu u vody nedaleko Plzně. Ideální zázemí pro rodinnou dovolenou, koupání, rybaření, cyklovýlety i víkendový únik z města.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#rezervace" class="btn btn-primary">📅 Ověřit volný termín</a>
+            <a href="#ubytovani" class="btn btn-outline">Prohlédnout vybavení</a>
+          </div>
+          <div class="hero-highlights">
+            <div class="hl-item">
+              <strong data-cfg="capacityLabel">Až 5 osob • 2 ložnice</strong>
+              <span>plné soukromí a pohodlí</span>
+            </div>
+            <div class="hl-item">
+              <strong>Krytá dřevěná terasa</strong>
+              <span>venkovní posezení &amp; gril</span>
+            </div>
+            <div class="hl-item">
+              <strong data-cfg="priceFromLabel">od 1 890 Kč / noc</strong>
+              <span>okamžitá kalkulace ceny</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card-wrap">
+          <div class="cabin-preview-card">
+            <div class="cabin-scene" aria-hidden="true">
+              <div class="scene-badge">🌲 150 m k vodě • Parkování u objektu</div>
+              <div class="scene-illustration">
+                <img src="favicon.svg" alt="" width="96" height="96">
+              </div>
+              <div class="scene-caption">
+                <strong>Mobilheim Hollitzer</strong>
+                <span>Klimatizace • Kuchyň • Wi-Fi • Terasa v lese</span>
+              </div>
+            </div>
+            <div class="quick-facts">
+              <div class="qf-row">
+                <span>🕒 Příjezd / Odjezd</span>
+                <strong>od 15:00 / do 10:00</strong>
+              </div>
+              <div class="qf-row">
+                <span>🏖️ Koupání &amp; rybaření</span>
+                <strong>přímo v areálu u přehrady</strong>
+              </div>
+              <div class="qf-row">
+                <span>🐾 Domácí mazlíčci</span>
+                <strong>po domluvě vítáni</strong>
+              </div>
+            </div>
+            <a href="#rezervace" class="btn btn-primary btn-block">Vybrat datum v kalendáři →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. VYBAVENÍ MOBILHEIMU -->
+    <section class="section" id="ubytovani">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Komfort jako doma</span>
+          <h2>Vybavení mobilheimu a zázemí</h2>
+          <p>
+            Mobilheim je navržený tak, abyste s sebou nemuseli vozit nic navíc — od ranní kávy na slunné lesní terase až po večerní grilování nebo chladnější podzimní večery.
+          </p>
+        </div>
+
+        <div class="amenities-grid">
+          <article class="amenity-card">
+            <div class="amenity-icon">🛏️</div>
+            <h3>2 samostatné ložnice</h3>
+            <p>Hlavní ložnice s manželským lůžkem, druhý pokoj se dvěma lůžky a pohodlné rozkládací lůžko v obývací části včetně lůžkovin.</p>
+          </article>
+
+          <article class="amenity-card">
+            <div class="amenity-icon">🍳</div>
+            <h3>Plně vybavená kuchyň</h3>
+            <p>Velká lednice s mrazákem, varná deska, mikrovlnná trouba, rychlovarná konvice, kávovar, kompletní nádobí a jídelní stůl.</p>
+          </article>
+
+          <article class="amenity-card">
+            <div class="amenity-icon">🪵</div>
+            <h3>Krytá terasa &amp; gril</h3>
+            <p>Prostorná zastřešená dřevěná terasa s výhledem do borového lesa, zahradním nábytkem, večerním osvětlením a grilem.</p>
+          </article>
+
+          <article class="amenity-card">
+            <div class="amenity-icon">❄️</div>
+            <h3>Klimatizace &amp; vytápění</h3>
+            <p>Tichá klimatizační jednotka pro horké letní dny i úsporné přitápění na jarní a podzimní pobyty u vody.</p>
+          </article>
+
+          <article class="amenity-card">
+            <div class="amenity-icon">🚿</div>
+            <h3>Vlastní koupelna &amp; WC</h3>
+            <p>Čistá koupelna se sprchovým koutem, umyvadlem, teplou vodou, ručníky a samostatnou toaletou přímo v mobilheimu.</p>
+          </article>
+
+          <article class="amenity-card">
+            <div class="amenity-icon">📶</div>
+            <h3>Wi-Fi, TV &amp; parkování</h3>
+            <p>Bezplatné Wi-Fi připojení, chytrá televize v obývacím koutě, úschova jízdních kol a vyhrazené parkování hned u mobilheimu.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. VIZUÁLNÍ GALERIE (PŘIPRAVENÁ NA FOTKY Z ASSETS/) -->
+    <section class="section section-alt" id="galerie">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Atmosféra místa</span>
+          <h2>Prostředí mobilheimu a lesního kempu</h2>
+          <p>
+            Spojení moderního dřevěného interiéru se stínem vzrostlých borovic a klidnou hladinou přehrady na Plzeňsku.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card g-terrace">
+            <div class="gallery-visual">
+              <span class="g-emoji" aria-hidden="true">🏡</span>
+              <span class="g-tag">Exteriér</span>
+            </div>
+            <figcaption>
+              <strong>Zastřešená dřevěná terasa</strong>
+              <span>Venkovní jídelní posezení s grilem ve stínu borovic</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card g-interior">
+            <div class="gallery-visual">
+              <span class="g-emoji" aria-hidden="true">🛋️</span>
+              <span class="g-tag">Interiér</span>
+            </div>
+            <figcaption>
+              <strong>Světlý obývací prostor s kuchyní</strong>
+              <span>Francouzské dveře přímo na terasu, TV, Wi-Fi a klimatizace</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card g-lake">
+            <div class="gallery-visual">
+              <span class="g-emoji" aria-hidden="true">🌊</span>
+              <span class="g-tag">Přehrada</span>
+            </div>
+            <figcaption>
+              <strong>Pláž a zátočiny přehrady</strong>
+              <span>Koupání, paddleboardy, šlapadla a klidná místa pro rybáře</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card g-forest">
+            <div class="gallery-visual">
+              <span class="g-emoji" aria-hidden="true">🌲</span>
+              <span class="g-tag">Příroda</span>
+            </div>
+            <figcaption>
+              <strong>Borový les &amp; cyklostezky</strong>
+              <span>Ranní klid, houbaření a značené trasy v okolí Plzně</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. INTERAKTIVNÍ REZERVAČNÍ KALENDÁŘ A KALKULAČKA -->
+    <section class="section" id="rezervace">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Online rezervace bez provize portálům</span>
+          <h2>Kalendář obsazenosti a rezervace pobytu</h2>
+          <p>
+            Klikněte v kalendáři na <strong>datum příjezdu</strong> a poté na <strong>datum odjezdu</strong>. Systém okamžitě ověří dostupnost a spočítá konečnou cenu pobytu.
+          </p>
+        </div>
+
+        <div class="admin-block-banner hidden" id="calAdminBanner">
+          <span>🔧 <strong>Režim správce je aktivní:</strong> Kliknutím na libovolný den v kalendáři ho zablokujete nebo uvolníte.</span>
+          <button type="button" class="btn btn-sm btn-outline" id="btnExitBlockMode">Ukončit blokování</button>
+        </div>
+
+        <div class="booking-layout">
+          <!-- LEVÝ SLOUPEC: KALENDÁŘ -->
+          <div class="calendar-panel">
+            <div class="cal-toolbar">
+              <div class="cal-nav-group">
+                <button type="button" class="cal-icon-btn" id="calPrevBtn" aria-label="Předchozí měsíc">←</button>
+                <h3 id="calMonthTitle">Měsíc</h3>
+                <button type="button" class="cal-icon-btn" id="calNextBtn" aria-label="Další měsíc">→</button>
+              </div>
+              <div class="cal-quick-btns">
+                <button type="button" class="chip-btn" id="calTodayBtn">Dnes</button>
+                <button type="button" class="chip-btn" id="calSummerBtn">☀️ Léto</button>
+                <button type="button" class="chip-btn" id="btnClearDates">Vyčistit výběr</button>
+              </div>
+            </div>
+
+            <div class="cal-weekdays" aria-hidden="true">
+              <span>Po</span><span>Út</span><span>St</span><span>Čt</span><span>Pá</span><span>So</span><span>Ne</span>
+            </div>
+
+            <div class="cal-days-grid" id="calDaysGrid" role="grid" aria-label="Kalendář dostupnosti"></div>
+
+            <div class="cal-legend">
+              <span><i class="leg-box leg-free"></i> Volno</span>
+              <span><i class="leg-box leg-selected"></i> Váš výběr</span>
+              <span><i class="leg-box leg-pending"></i> Rezervováno (čeká)</span>
+              <span><i class="leg-box leg-booked"></i> Obsazeno</span>
+            </div>
+          </div>
+
+          <!-- PRAVÝ SLOUPEC: FORMULÁŘ A KALKULACE -->
+          <div class="booking-form-panel">
+            <form id="bookingForm" novalidate>
+              <div class="selected-dates-bar">
+                <div class="date-slot">
+                  <small>Příjezd (od 15:00)</small>
+                  <strong id="checkInDisplay">Vyberte v kalendáři</strong>
+                </div>
+                <div class="date-arrow" aria-hidden="true">→</div>
+                <div class="date-slot">
+                  <small>Odjezd (do 10:00)</small>
+                  <strong id="checkOutDisplay">Vyberte v kalendáři</strong>
+                </div>
+                <span class="nights-pill" id="nightsBadge">0 nocí</span>
+              </div>
+
+              <div class="form-row-two">
+                <div class="field-group">
+                  <label for="guestCount">Počet osob</label>
+                  <select id="guestCount" name="guests">
+                    <option value="2" selected>2 osoby</option>
+                    <option value="3">3 osoby</option>
+                    <option value="4">4 osoby</option>
+                    <option value="5">5 osob</option>
+                  </select>
+                </div>
+                <div class="field-group extras-group">
+                  <span class="field-label">Volitelné doplňky</span>
+                  <label class="check-line">
+                    <input type="checkbox" id="optPet">
+                    <span>🐾 Domácí mazlíček (+<span data-cfg="feePet">350</span> Kč)</span>
+                  </label>
+                  <label class="check-line">
+                    <input type="checkbox" id="optCleaning" checked>
+                    <span>✨ Závěrečný úklid (+<span data-cfg="feeCleaning">600</span> Kč)</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="price-box" id="priceSummaryBox">
+                <div class="price-lines" id="priceLines">
+                  <div class="price-line muted">Klikněte na datum příjezdu a odjezdu pro výpočet ceny pobytu (min. <span data-cfg="minNights">2</span> noci).</div>
+                </div>
+                <div class="price-total-row">
+                  <div>
+                    <strong>Celková cena pobytu</strong>
+                    <small id="depositPriceVal">Záloha 30 % po potvrzení termínu</small>
+                  </div>
+                  <span class="total-amount" id="totalPriceVal">0 Kč</span>
+                </div>
+              </div>
+
+              <div class="form-row-two">
+                <div class="field-group">
+                  <label for="guestName">Jméno a příjmení *</label>
+                  <input type="text" id="guestName" required placeholder="Jan Novák" autocomplete="name">
+                </div>
+                <div class="field-group">
+                  <label for="guestPhone">Telefon *</label>
+                  <input type="tel" id="guestPhone" required placeholder="+420 777 123 456" autocomplete="tel">
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label for="guestEmail">E-mail pro potvrzení rezervace *</label>
+                <input type="email" id="guestEmail" required placeholder="jan.novak@email.cz" autocomplete="email">
+              </div>
+
+              <div class="field-group">
+                <label for="guestNote">Poznámka k pobytu (orientační čas příjezdu, dotazy)</label>
+                <textarea id="guestNote" rows="2" placeholder="Např. přijedeme v pátek kolem 17:00, bereme s sebou 2 kola..."></textarea>
+              </div>
+
+              <div class="form-alert hidden" id="formAlertBox" role="alert"></div>
+
+              <button type="submit" class="btn btn-primary btn-block" id="submitBookingBtn">
+                ✔️ Odeslat nezávaznou rezervaci termínu
+              </button>
+            </form>
+
+            <!-- POTVRZENÍ ODESLANÉ REZERVACE -->
+            <div class="booking-success hidden" id="bookingSuccessBox">
+              <div class="success-head">
+                <span class="success-icon">✅</span>
+                <div>
+                  <h3>Termín byl předběžně zarezervován!</h3>
+                  <p>Vybrané dny jsme označili v kalendáři jako <strong>Rezervováno (čeká na potvrzení)</strong>.</p>
+                </div>
+              </div>
+              <pre class="summary-pre" id="confirmedSummaryText"></pre>
+              <div class="card-actions">
+                <a href="#kontakt" class="btn btn-primary" id="btnSendMailto">📧 Odeslat e-mailem majiteli</a>
+                <button type="button" class="btn btn-outline" id="btnCopySummary">📋 Zkopírovat souhrn</button>
+                <button type="button" class="btn btn-outline" id="btnNewBooking">Nová rezervace</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PŘEHRADA & OKOLÍ PLZNĚ -->
+    <section class="section section-alt" id="okoli">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Zážitky u vody i v lese</span>
+          <h2>Co nabízí kemp u přehrady a okolí Plzně</h2>
+          <p>
+            Ideální kombinace klidné přírody přímo u vody a rychlé dostupnosti výletních cílů na Plzeňsku.
+          </p>
+        </div>
+
+        <div class="amenities-grid four-cols">
+          <article class="amenity-card">
+            <div class="amenity-icon">🏊</div>
+            <h3>Koupání &amp; vodní sporty</h3>
+            <p>Travnaté i písčité vstupy do vody, půjčovna šlapadel, lodiček a ideální klidná hladina pro paddleboard.</p>
+          </article>
+
+          <article class="amenity-card">
+            <div class="amenity-icon">🎣</div>
+            <h3>Rybaření u přehrady</h3>
+            <p>Oblíbený rybářský revír s klidnými zátokami v docházkové vzdálenosti přímo od mobilheimu.</p>
+          </article>
+
+          <article class="amenity-card">
+            <div class="amenity-icon">🍄</div>
+            <h3>Lesy &amp; houbaření</h3>
+            <p>Kemp obklopují hluboké jehličnaté a smíšené lesy plné lesních cest, borůvek a houbařských míst.</p>
+          </article>
+
+          <article class="amenity-card">
+            <div class="amenity-icon">🚴</div>
+            <h3>Cyklotrasy &amp; výlety</h3>
+            <p>Značené cyklostezky kolem přehrady, zříceniny a vyhlídky nad údolím i rychlý dojezd do Plzně za kulturou a gastronomií.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CENÍK A KONTAKT -->
+    <section class="section" id="cenik">
+      <div class="container dual-cards-grid">
+        <div class="spotlight-card">
+          <span class="section-tag">Přehledné podmínky</span>
+          <h2>Orientační ceník ubytování</h2>
+          <p>Cena platí za <strong>celý mobilheim za noc</strong> (nikoliv za osobu) včetně spotřeby energií, vody, lůžkovin a parkování jednoho vozu přímo u objektu.</p>
+
+          <div class="rate-table">
+            <div class="rate-row">
+              <span>Všední noc mimo hlavní sezónu (Ne–Čt)</span>
+              <strong><span data-cfg="rateWeekday">1 890</span> Kč / noc</strong>
+            </div>
+            <div class="rate-row">
+              <span>Víkendová noc (Pá–So)</span>
+              <strong><span data-cfg="rateWeekend">2 290</span> Kč / noc</strong>
+            </div>
+            <div class="rate-row">
+              <span>Letní prázdniny (červenec – srpen)</span>
+              <strong><span data-cfg="rateSummer">2 590</span> Kč / noc</strong>
+            </div>
+            <div class="rate-row">
+              <span>Závěrečný úklid / Domácí mazlíček</span>
+              <strong><span data-cfg="feeCleaning">600</span> Kč / <span data-cfg="feePet">350</span> Kč</strong>
+            </div>
+          </div>
+          <small class="muted-note">Minimální délka pobytu: <span data-cfg="minNights">2</span> noci. Rezervace je závazná po potvrzení majitelem a úhradě zálohy 30 %.</small>
+        </div>
+
+        <div class="spotlight-card" id="kontakt">
+          <span class="section-tag">Kontakt na ubytování</span>
+          <h2>Dotazy a přímá domluva</h2>
+          <p data-cfg="locationNote">
+            Mobilheim Hollitzer se nachází v klidné lesní části kempu přímo u přehrady nedaleko Plzně. Přesnou navigaci a pokyny k příjezdu zasíláme společně s potvrzením rezervace.
+          </p>
+
+          <div class="contact-rows">
+            <div class="contact-row">
+              <div>
+                <small>E-mail pro rezervace</small>
+                <a href="mailto:rezervace@hollitzer.cz" class="contact-val" data-cfg="contactEmail">rezervace@hollitzer.cz</a>
+              </div>
+              <button type="button" class="copy-chip" data-copy-cfg="email">📋 Kopírovat</button>
+            </div>
+
+            <div class="contact-row">
+              <div>
+                <small>Telefon</small>
+                <a href="tel:+420777000111" class="contact-val" data-cfg="contactPhone">+420 777 000 111</a>
+              </div>
+              <button type="button" class="copy-chip" data-copy-cfg="phone">📋 Kopírovat</button>
+            </div>
+          </div>
+
+          <div class="owner-entry-bar">
+            <span>Jste majitel objektu? Vyzkoušejte správu kalendáře a cen:</span>
+            <button type="button" class="chip-btn" id="openAdminBtn">🔐 Správa majitele (demo)</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODÁLNÍ OKNO SPRÁVY MAJITELE (DEMO PIN 1234) -->
+  <div class="modal-backdrop hidden" id="adminModal" role="dialog" aria-modal="true" aria-labelledby="adminModalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="adminModalTitle">🔐 Správa ubytování — Mobilheim Hollitzer</h3>
+        <button type="button" class="cal-icon-btn" id="closeAdminBtn" aria-label="Zavřít okno">✕</button>
+      </div>
+
+      <div id="adminLoginView">
+        <p class="muted-note">Pro vstup do ukázkové správy rezervací, blokování termínů a úpravy ceníku zadejte PIN majitele (pro klientskou ukázku zadejte <code>1234</code>):</p>
+        <div class="pin-row">
+          <input type="password" id="adminPinInput" placeholder="Zadejte PIN (1234)" maxlength="12" inputmode="numeric">
+          <button type="button" class="btn btn-primary" id="adminPinSubmitBtn">Odemknout</button>
+        </div>
+        <div class="form-alert hidden" id="adminPinError">Nesprávný PIN. Pro ukázku použijte 1234.</div>
+      </div>
+
+      <div id="adminPanelView" class="hidden">
+        <div class="admin-actions-bar">
+          <button type="button" class="btn btn-sm btn-primary" id="btnToggleBlockMode">📅 Blokovat / uvolnit dny kliknutím v kalendáři</button>
+          <button type="button" class="btn btn-sm btn-outline" id="btnResetDemoData">🔄 Obnovit výchozí ukázku</button>
+          <button type="button" class="btn btn-sm btn-outline" id="adminLogoutBtn">Odhlásit</button>
+        </div>
+
+        <h4>Přijaté rezervace v prohlížeči</h4>
+        <div class="admin-bookings-list" id="adminBookingsList"></div>
+
+        <h4>Rychlé nastavení objektu a ceníku</h4>
+        <form id="adminConfigForm" class="admin-cfg-grid">
+          <label>Lokalita / podtitul kempu
+            <input type="text" id="cfgSubtitle">
+          </label>
+          <label>Max. počet osob
+            <input type="number" id="cfgMaxGuests" min="1" max="10">
+          </label>
+          <label>Min. počet nocí
+            <input type="number" id="cfgMinNights" min="1" max="14">
+          </label>
+          <label>Všední noc (Kč)
+            <input type="number" id="cfgRateWeekday" min="500" step="50">
+          </label>
+          <label>Víkend Pá–So (Kč)
+            <input type="number" id="cfgRateWeekend" min="500" step="50">
+          </label>
+          <label>Léto VII–VIII (Kč)
+            <input type="number" id="cfgRateSummer" min="500" step="50">
+          </label>
+          <label>Závěrečný úklid (Kč)
+            <input type="number" id="cfgFeeCleaning" min="0" step="50">
+          </label>
+          <label>Domácí mazlíček (Kč)
+            <input type="number" id="cfgFeePet" min="0" step="50">
+          </label>
+          <label>Kontaktní e-mail
+            <input type="email" id="cfgEmail">
+          </label>
+          <label>Kontaktní telefon
+            <input type="text" id="cfgPhone">
+          </label>
+          <div class="admin-save-row">
+            <button type="submit" class="btn btn-primary btn-sm">💾 Uložit nastavení ukázky</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="favicon.svg" alt="" width="24" height="24">
+        <span>Mobilheim Hollitzer • <a href="https://xn--mare-j6a.eu/" target="_blank" rel="noopener" class="creator-link">© 2026 Created by Pavel Mareš (mareš.eu)</a></span>
+      </div>
+      <div class="footer-links">
+        <a href="#ubytovani">Vybavení</a>
+        <a href="#rezervace">Rezervace</a>
+        <a href="#cenik">Ceník</a>
+        <a href="#kontakt">Kontakt</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="copy-toast" id="copyToast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

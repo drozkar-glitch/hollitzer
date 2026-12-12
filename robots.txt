@@ -1,0 +1,3 @@
+# Managed by Stavitel Web Plugin (client_preview)
+User-agent: *
+Disallow: /
